@@ -7,6 +7,7 @@ permalink: /replication-targets/
 <link rel="stylesheet" href="{{ '/assets/css/replication-targets.css' | relative_url }}">
 
 <div class="replication-targets-page">
+<p><em>Demo version: this preview lists findings from the ReFiNe-MDD pilot only. The full pool of eligible findings across psychiatric and neurological conditions, identified by the systematic literature search, and further functions will be added before the launch of the replication phase.</em></p>
 
 <!-- ============================================================
      Replication Targets — loads papers.json and renders cards
