@@ -26,8 +26,9 @@ This page will contain the following resources and protocols to be used for cond
 
 **Previous work**
 
-Here, we provide further references of previous publications and replications from the ReFiNe team. These include a detailed replication guide proposing an MRI-tailored spatially informed framework of how to conduct and evaluate replications which constitutes the conceptual basis of ReFiNe, as well as cross-dataset conceptual replications of frequently investigated findings in the domain of depression neuroimaging. Furthermore, completed direct replications in the context of the ReFiNe-MDD pilot study can be found here (each individual replication as a separate component of the OSF project): [ReFiNe-MDD OSF](https://osf.io/n86q9/overview)
-
-1. Altegoer, ... Goltermann (2026). Toward a replicable neuroimaging science: A framework for conducting MRI replication research. PsyArXiv. https://doi.org/10.31234/osf.io/ycwuv_v1
-2. Goltermann et al. (2025). Gray matter correlates of childhood maltreatment lack replicability in a multi-cohort brain-wide association study. Nature Communications. https://doi.org/10.1038/s41467-025-62374-w
-3. Dannlowski, ... Goltermann (2026). The neuroanatomy of depression: weak but replicable effects in 4021 individuals from three clinical cohorts. Neuropsychopharmacology. https://doi.org/10.1038/s41386-026-02491-2
+Here, we provide further references of previous publications and replications from the ReFiNe team. The ReFiNe-MDD pilot study, a series of 29 preregistered direct replications of depression-related gray matter findings, tested the complete ReFiNe workflow and is reported in a preprint (1). Each completed replication of the pilot is available as a separate component of the [ReFiNe-MDD OSF](https://osf.io/n86q9/overview) project. Further references include a detailed replication guide proposing an MRI-tailored spatially informed framework of how to conduct and evaluate replications, which constitutes the conceptual basis of ReFiNe (2), as well as cross-dataset conceptual replications of frequently investigated findings in the domain of depression neuroimaging (3, 4).
+ 
+1. Goltermann, Altegoer, ... Dannlowski, Opel (2026). The replicability of depression-related gray matter findings: a series of preregistered direct replications. medRxiv. https://doi.org/10.64898/2026.12.17.26370773
+2. Altegoer, ... Goltermann (2026). Toward a replicable neuroimaging science: A framework for conducting MRI replication research. PsyArXiv. https://doi.org/10.31234/osf.io/ycwuv_v1
+3. Goltermann et al. (2025). Gray matter correlates of childhood maltreatment lack replicability in a multi-cohort brain-wide association study. Nature Communications. https://doi.org/10.1038/s41467-025-62374-w
+4. Dannlowski, Goltermann (2026). The neuroanatomy of depression: weak but replicable effects in 4021 individuals from three clinical cohorts. Neuropsychopharmacology. https://doi.org/10.1038/s41386-026-02491-2
