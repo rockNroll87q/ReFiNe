@@ -8,7 +8,7 @@ permalink: /contributors/
 
 <hr>
 
-> **ReFiNe partner cohorts:** research groups holding ten clinical and population cohorts, including NESDA, PRONIA, EU-AIMS LEAP and the German National Cohort (NAKO), have joined ReFiNe as partner cohorts and will potentially contribute replications with their data. See the [list of partner cohorts](#partners) under Current contributors. Teams who want to replicate in publicly available data can use the [list of open datasets](#open-datasets).
+> **ReFiNe partner cohorts:** research groups holding ten clinical and population cohorts, including NESDA, PRONIA, EU-AIMS LEAP and the German National Cohort (NAKO), have joined ReFiNe as partner cohorts, that will potentially be used as replication datasets. See the [list of partner cohorts](#partners) under Current contributors. Teams who want to replicate in publicly available data can use the [list of open datasets](#open-datasets).
 
 # How to contribute to ReFiNe
 Researchers can directly contribute to ReFiNe conducting a direct replication study using data that they have access to (either institutional access or openly available datasets) as a replication dataset. ReFiNe follows a decentralized collaborative concept in which participating research groups perform all analyses locally using their own datasets while following harmonized replication protocols. No transfer of individual participant data to ReFiNe is required. In addition, researchers with experience in MRI analysis can serve as independent raters to judge the success of replications conducted by other teams, using standardized rating material.
